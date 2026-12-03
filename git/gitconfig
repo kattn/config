@@ -4,3 +4,10 @@
     br = branch
     ci = commit
     st = status
+    main = checkout main
+    pfwl = push --force-with-lease
+    cian = commit --amend --no-edit
+[branch "main"]
+    deleteMerged = false
+[branch "master"]
+    deleteMerged = false
